@@ -13,7 +13,7 @@ As a brief overview, this repository is a monolithic repository responsible for 
 
 All open engineering issues in this repository can be [found here](https://github.com/alicenet/ui/issues?q=is%3Aopen+-label%3Aui%2Fux)
 
-## UI / UX Personell: :paintbrush:
+## UI / UX Team: :paintbrush:
 
 -  UI/UX stories will be handled in this repository due to the close link they share with the engineering efforts.  
 
