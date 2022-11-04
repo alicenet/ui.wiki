@@ -65,6 +65,11 @@ __do not use__ relative imports as they can quickly be difficult to read in heav
 
 Folders directly related to multipart components should be capitalized (See ComplexGenericComponent for an example below)
 
+### Documentation
+
+When writing code please always use [JSDoc](https://jsdoc.app/) syntax to document your functions, not only will this provide context to other developers it will allow us to quickly generate specific documentation and provide intellisense to most IDEs without the use of Typescript.
+
+Inline comments are also encouraged in addition to JSDoc if you are doing anything that is not common, such as complex state handling,math, or smart contract related functionality
 ### Custom CSS
 
 Custom CSS should be __very rare__ when using the design system. 
